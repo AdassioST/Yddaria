@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fc4746f5d638a214b907c465e5a9b35b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - movement: {fileID: -5079755960131580628, guid: 432ade8553f04c745b17a3278d7fcf65, type: 3}
+  - jump: {fileID: 2815670776279187520, guid: 432ade8553f04c745b17a3278d7fcf65, type: 3}
+  - dash: {fileID: -1271046967042269783, guid: 432ade8553f04c745b17a3278d7fcf65, type: 3}
+  - attack: {fileID: -3239535575273029261, guid: 432ade8553f04c745b17a3278d7fcf65, type: 3}
+  - pointerPosition: {fileID: 2945389929116119717, guid: 432ade8553f04c745b17a3278d7fcf65, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
