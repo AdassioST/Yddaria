@@ -121,7 +121,7 @@ public class FrozenStun : MonoBehaviour
 
         slowMo.DisableSlowMotion();
 
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         OnDone?.Invoke();
     }
 }

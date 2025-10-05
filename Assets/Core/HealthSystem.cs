@@ -172,7 +172,7 @@ public class HealthSystem : MonoBehaviour
         onInvincibility = false;
     }
 
-    //DEBUGGING. ARREGLAR ESTO AL MÉTODO DE ARRIBA
+    //DEBUGGING. ARREGLAR ESTO AL Mï¿½TODO DE ARRIBA
     public void TakeDamage(int damage, GameObject sender)
     {
         currentHealth -= damage;
@@ -184,7 +184,7 @@ public class HealthSystem : MonoBehaviour
 
     }
 
-    //DEBUGGING. AÑADIR BIEN ESTA FUNCIÓN NO SOLO AL PRECIONAR UN BOTÓN
+    //DEBUGGING. Aï¿½ADIR BIEN ESTA FUNCIï¿½N NO SOLO AL PRECIONAR UN BOTï¿½N
     public void Heal(int healAmount, GameObject sender)
     {
         currentHealth += healAmount;
@@ -379,7 +379,7 @@ public class HealthSystem : MonoBehaviour
 
     public void TriggerDeath(GameObject sender)
     {
-        mov.rb.velocity = Vector2.zero;
+        mov.rb.linearVelocity = Vector2.zero;
 
         OnDeathWithReference?.Invoke(sender);
         isDead = true;
@@ -389,7 +389,7 @@ public class HealthSystem : MonoBehaviour
         {
             StopAllCoroutines();
 
-            Debug.Log("No mame compa, sí se murió");
+            Debug.Log("No mame compa, sï¿½ se muriï¿½");
 
             Respawn();
         }
@@ -399,9 +399,9 @@ public class HealthSystem : MonoBehaviour
             healthBar.gameObject.SetActive(false);
 
             animator.SetTrigger("Die");
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
 
-            Debug.Log("La chingadera esa " + this.gameObject + " se murió");
+            Debug.Log("La chingadera esa " + this.gameObject + " se muriï¿½");
         }
     }
 
@@ -424,7 +424,7 @@ public class HealthSystem : MonoBehaviour
 
         isDead = false;
 
-        Debug.Log("No se ocupe, ya lo reviví");
+        Debug.Log("No se ocupe, ya lo revivï¿½");
     }
 
     private IEnumerator FlashOnLowHealth()

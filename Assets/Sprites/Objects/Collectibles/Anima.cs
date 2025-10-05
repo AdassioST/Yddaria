@@ -30,7 +30,7 @@ public class Anima : MonoBehaviour, ICollectible
         if (hasTarget)
         {
             Vector2 targetDirection = (targetPos - transform.position).normalized;
-            rb.velocity = new Vector2(targetDirection.x, targetDirection.y) * magnetSpeed;
+            rb.linearVelocity = new Vector2(targetDirection.x, targetDirection.y) * magnetSpeed;
         }
     }
 

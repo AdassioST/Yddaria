@@ -105,17 +105,17 @@ public class CharacterMovement : MonoBehaviour
 
         if (isMelee)
         {
-            rb.velocity = new Vector2(movementInput.x * stats.movementSpeed, rb.velocity.y);
+            rb.linearVelocity = new Vector2(movementInput.x * stats.movementSpeed, rb.linearVelocity.y);
         }
 
         else
         {
-            rb.velocity = new Vector2(movementInput.x * stats.movementSpeed, movementInput.y * stats.movementSpeed);
+            rb.linearVelocity = new Vector2(movementInput.x * stats.movementSpeed, movementInput.y * stats.movementSpeed);
         }
 
         UpdateAnimationState();
 
-        if (isGrounded() && rb.velocity.y <= 0)
+        if (isGrounded() && rb.linearVelocity.y <= 0)
         {
             dashAmount = stats.maxDashes;
 
@@ -190,7 +190,7 @@ public class CharacterMovement : MonoBehaviour
         }
 
 
-        velocityDelta = rb.velocity.y;
+        velocityDelta = rb.linearVelocity.y;
 
         if (velocityDelta > -2 && 2 > velocityDelta)
         {
@@ -226,7 +226,7 @@ public class CharacterMovement : MonoBehaviour
         {
             isJumping = true;
             jumpTime = jumpStartTime;
-            rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
 
             if (canLeaveDust)
             {
@@ -298,7 +298,7 @@ public class CharacterMovement : MonoBehaviour
         float originalGravity = rb.gravityScale;
         rb.gravityScale = 0f;
 
-        rb.velocity = pointerDirection * dashingPower;
+        rb.linearVelocity = pointerDirection * dashingPower;
 
         yield return new WaitForSeconds(dashingTime);
 
@@ -318,7 +318,7 @@ public class CharacterMovement : MonoBehaviour
         float originalGravity = rb.gravityScale;
 
         rb.gravityScale = 0f;
-        rb.velocity = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
 
         rb.gravityScale = originalGravity;
 

@@ -24,7 +24,7 @@ public class ProjectileBehavior : MonoBehaviour
 
         Vector3 direction = target.transform.position - transform.position;
 
-        rb.velocity = new Vector2 (direction.x, direction.y).normalized * projectileSpeed;
+        rb.linearVelocity = new Vector2 (direction.x, direction.y).normalized * projectileSpeed;
 
         float rotation = Mathf.Atan2(-direction.y, -direction.x) * Mathf.Rad2Deg;
 
@@ -69,7 +69,7 @@ public class ProjectileBehavior : MonoBehaviour
 
     public void TriggerExplosion()
     {
-        rb.velocity = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
         animator.SetTrigger("Explode");
     }
 }

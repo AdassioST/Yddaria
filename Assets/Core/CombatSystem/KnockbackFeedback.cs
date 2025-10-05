@@ -41,7 +41,7 @@ public class KnockbackFeedback : MonoBehaviour
     private IEnumerator Reset()
     {
         yield return new WaitForSeconds(stunTime * (1 - stats.tenacity));
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         OnDone?.Invoke();
     }
 }

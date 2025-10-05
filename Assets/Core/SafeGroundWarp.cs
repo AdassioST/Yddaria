@@ -45,7 +45,7 @@ public class SafeGroundWarp : MonoBehaviour
         //Effects
 
         player.transform.position = safeGroundPosition;
-        movement.rb.velocity = Vector2.zero;
+        movement.rb.linearVelocity = Vector2.zero;
     }
 
     private void OnTriggerEnter2D(Collider2D coll)
